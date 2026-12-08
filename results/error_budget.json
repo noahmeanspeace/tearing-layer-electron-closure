@@ -1,0 +1,75 @@
+{
+  "parameters": {
+    "K": 0.75,
+    "tau": 0.1,
+    "b": 1.0,
+    "de": 0.05,
+    "L": 1
+  },
+  "versions": {
+    "python": "3.14.7",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "mpmath": "1.3.0",
+    "sympy": "1.14.0"
+  },
+  "model_reduction": {
+    "rigorous_finite_width_error": null,
+    "scope": "constant flux, linear inner shear, prescribed ideal outer load"
+  },
+  "closure_and_root_crosscheck": {
+    "kinetic": {
+      "matching": 0.0008530442573382412,
+      "physical_space": 0.0008530442573346953,
+      "cross_route_relative_error": 4.156786026499049e-12,
+      "relative_bias_to_kinetic": 0.0
+    },
+    "fluid": {
+      "matching": 0.0006885227114336146,
+      "physical_space": 0.0006885227114307516,
+      "cross_route_relative_error": 4.158229316431061e-12,
+      "relative_bias_to_kinetic": -0.19286402140257541
+    },
+    "landau": {
+      "matching": 0.0009321011174227745,
+      "physical_space": 0.0009321011174188986,
+      "cross_route_relative_error": 4.158229316431061e-12,
+      "relative_bias_to_kinetic": 0.0926761529714939
+    },
+    "pade": {
+      "matching": 0.0008132986597474492,
+      "physical_space": 0.0008132986597440666,
+      "cross_route_relative_error": 4.1591174948507614e-12,
+      "relative_bias_to_kinetic": -0.046592655948251016
+    }
+  },
+  "space": {
+    "inner": "compactified full half-line",
+    "outer": "exact tail Robin data at X, independent Riccati shooting",
+    "relative_jump_error_by_X": {
+      "1.25": 8.604783552357276e-12,
+      "4.0": 3.8835601401387976e-12,
+      "8.0": 4.158340338733524e-12
+    }
+  },
+  "discretization": {
+    "velocity_order_vs_complex_jump_relative_error": {
+      "8": 0.004038461334239772,
+      "16": 2.238272782196733e-06,
+      "32": 3.0027459917734422e-15
+    },
+    "outer_relative_jump_error_by_rtol": {
+      "1e-05": 1.2097205903671693e-07,
+      "1e-08": 1.7203893865058717e-10,
+      "2e-11": 4.158340338733524e-12
+    }
+  },
+  "special_functions_and_integration": {
+    "sample_count": 36,
+    "double_vs_50_digit_max_absolute": 8.410535528981883e-16,
+    "double_vs_50_digit_max_relative": 1.0538242602370193e-14,
+    "kinetic_C_independent_hyperu_50digits": "0.85478175416348219169216039464663918223844838882345",
+    "double_absolute_discrepancy": 1.5180823053068161e-16
+  },
+  "interpretation": "Floating comparisons are diagnostics. See certificate.json for rational enclosures."
+}
